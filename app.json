@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "RNCourse",
+    "slug": "RNCourse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#4b0808",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4b0808"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "userInterfaceStyle": "light",
+      "backgroundColor": "#4b0808"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#4b0808"
+      },
+      "backgroundColor": "#4b0808",
+      "userInterfaceStyle": "light"
+    },
+    "plugins": ["expo-font"]
+  }
+}
